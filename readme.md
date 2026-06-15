@@ -69,7 +69,7 @@ Email: [praveen.bca2326@gmail.com](mailto:praveen.bca2326@gmail.com)
 
 GitHub: https://github.com/kumar-praveen
 
-LinkedIn: Add your LinkedIn profile URL here
+LinkedIn: https://linkedin.com/in/praveen76
 
 ## License
 
