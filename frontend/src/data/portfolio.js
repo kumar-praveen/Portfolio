@@ -1,3 +1,13 @@
+import ClassConnectImage from "../assets/projects screenshots/ClassConnect.webp";
+import RxCareImage from "../assets/projects screenshots/RxCare.webp";
+import MahabodhiImage from "../assets/projects screenshots/Mahabodhi.webp";
+import OlaImage from "../assets/projects screenshots/Ola.webp";
+import C_Certificate from "../assets/certificates/C_Certificate.webp";
+import ExcelCertificate from "../assets/certificates/Excel_Certificate.webp";
+import JavascriptCertificate from "../assets/certificates/Javascript_Certificate.webp";
+import PythonCertificate from "../assets/certificates/Python_Certificate.webp";
+import SqlCertificate from "../assets/certificates/SQL_Certificate.webp";
+
 export const personalInfo = {
   name: "Praveen",
   roles: ["Full Stack Developer", "Data Analyst", "Problem Solver"],
@@ -41,7 +51,7 @@ export const projects = [
     technologies: ["React", "Node.js", "MongoDB", "Razorpay", "Redux"],
     liveUrl: "#",
     githubUrl: "https://github.com/kumar-praveen/RxCare-Online-Drug-Store",
-    preview: "/src/assets/projects screenshots/RxCare.webp",
+    preview: RxCareImage,
   },
   {
     id: 2,
@@ -53,7 +63,7 @@ export const projects = [
     liveUrl: "#",
     githubUrl: "https://github.com/kumar-praveen/ClassConnect",
     emoji: "📋",
-    preview: "/src/assets/projects screenshots/ClassConnect.webp",
+    preview: ClassConnectImage,
   },
   {
     id: 3,
@@ -71,7 +81,7 @@ export const projects = [
     liveUrl: "#",
     githubUrl: "https://github.com/kumar-praveen/Ola-Data-Analysis-Project",
     emoji: "📊",
-    preview: "/src/assets/projects screenshots/Ola.webp",
+    preview: OlaImage,
   },
   {
     id: 4,
@@ -82,7 +92,7 @@ export const projects = [
     technologies: ["NextJS", "Express.js", "MongoDB"],
     liveUrl: "#",
     githubUrl: "https://github.com/kumar-praveen/Mahabodhi-College-Clone",
-    preview: "/src/assets/projects screenshots/Mahabodhi.webp",
+    preview: MahabodhiImage,
   },
 ];
 
@@ -117,7 +127,7 @@ export const skillCategories = [
       { name: "Python", icon: "SiPython" },
       { name: "NumPy", icon: "SiNumpy" },
       { name: "Pandas", icon: "SiPandas" },
-      { name: "Matplotlib", icon: "FaChartPie" }, // or another available chart icon
+      { name: "Matplotlib", icon: "FaChartPie" },
       { name: "SQL", icon: "SiMysql" },
       { name: "Microsoft Excel", icon: "FaRegFileExcel" },
       { name: "Power BI", icon: "BsBarChartFill" },
@@ -149,7 +159,7 @@ export const certifications = [
     title: "SQL Certificate from HackerRank",
     issuer: "HackerRank",
     date: "June 2025",
-    certificateUrl: "/src/assets/certificates/SQL_Certificate.webp",
+    certificateUrl: SqlCertificate,
     gradient: "from-amber-500 to-orange-500",
   },
   {
@@ -157,7 +167,7 @@ export const certifications = [
     title: "Python Certificate for Spoken Tutorial-IIT Bombay",
     issuer: "IIT Bombay",
     date: "March 2024",
-    certificateUrl: "/src/assets/certificates/Python_Certificate.webp",
+    certificateUrl: PythonCertificate,
     gradient: "from-blue-500 to-indigo-500",
   },
   {
@@ -165,7 +175,7 @@ export const certifications = [
     title: "Javascript Certificate from Spoken Tutorial-IIT Bombay",
     issuer: "IIT Bombay",
     date: "September 2025",
-    certificateUrl: "/src/assets/certificates/Javascript_Certificate.webp",
+    certificateUrl: JavascriptCertificate,
     gradient: "from-green-500 to-emerald-500",
   },
   {
@@ -173,7 +183,7 @@ export const certifications = [
     title: "MS Excel Certificate from Simplilearn",
     issuer: "Simplilearn",
     date: "January 2026",
-    certificateUrl: "/src/assets/certificates/Excel_Certificate.webp",
+    certificateUrl: ExcelCertificate,
     gradient: "from-red-500 to-pink-500",
   },
   {
@@ -181,7 +191,7 @@ export const certifications = [
     title: "C Programming Certificate from Spoken Tutorial-IIT Bombay",
     issuer: "IIT Bombay",
     date: "June 2025",
-    certificateUrl: "/src/assets/certificates/C_Certificate.webp",
+    certificateUrl: C_Certificate,
     gradient: "from-cyan-500 to-blue-500",
   },
 ];

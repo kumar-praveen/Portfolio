@@ -12,6 +12,7 @@ import {
   SiInstagram,
 } from "react-icons/si";
 import { FaLinkedin } from "react-icons/fa";
+import ProfilePic from "../assets/Praveen1.webp"
 
 const Hero = () => {
   const [roleIndex, setRoleIndex] = useState(0);
@@ -220,7 +221,7 @@ const Hero = () => {
               <div className="absolute inset-0 flex items-center justify-center overflow-hidden">
                 <div className="w-44 h-44 md:w-56 md:h-56 rounded-2xl p-[2px] overflow-hidden">
                   <img
-                    src="/src/assets/Praveen1.webp"
+                    src={ProfilePic}
                     alt="Praveen Kumar"
                     loading="lazy"
                     width={400}
