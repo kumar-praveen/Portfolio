@@ -31,6 +31,10 @@ import {
 import SectionHeading from "./SectionHeading";
 import { skillCategories } from "@/data/portfolio";
 import { X } from "lucide-react";
+import { FaRegFileExcel, FaChartPie } from "react-icons/fa";
+import { BsBarChartFill } from "react-icons/bs";
+import { FaCss } from "react-icons/fa6";
+import { TbApi } from "react-icons/tb";
 
 const iconMap = {
   SiReact,
@@ -60,7 +64,12 @@ const iconMap = {
   SiNumpy,
   SiPandas,
   SiGithub,
-  SiVsco
+  SiVsco,
+  FaRegFileExcel,
+  BsBarChartFill,
+  FaChartPie,
+  FaCss,
+  TbApi,
 };
 
 const Skills = () => {

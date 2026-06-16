@@ -1,7 +1,7 @@
 export const personalInfo = {
   name: "Praveen",
   roles: ["Full Stack Developer", "Data Analyst", "Problem Solver"],
-  bio: "Passionate full stack developer with 5+ years of experience building modern web applications. I love transforming complex problems into simple, beautiful, and intuitive solutions.",
+  bio: "Aspiring Full-Stack Developer and Data Analyst passionate about building modern web applications and transforming data into actionable insights.",
   longBio:
     "I'm a BCA student and aspiring Full-Stack Developer & Data Analyst passionate about building scalable web applications and transforming data into actionable insights. I work with the MERN stack, Python, SQL, Excel, and Power BI to create impactful digital solutions.",
   email: "praveen.bca2326@gmail.com",
@@ -101,13 +101,13 @@ export const skillCategories = [
       { name: "Next.js", icon: "SiNextdotjs" },
       { name: "JavaScript", icon: "SiJavascript" },
       { name: "HTML5", icon: "SiHtml5" },
-      { name: "CSS3", icon: "SiCss3" },
+      { name: "CSS3", icon: "FaCss" },
       { name: "TailwindCSS", icon: "SiTailwindcss" },
       { name: "Redux", icon: "SiRedux" },
       { name: "Framer Motion", icon: "SiFramer" },
       { name: "Node.js", icon: "SiNodedotjs" },
       { name: "Express", icon: "SiExpress" },
-      { name: "REST APIs", icon: "SiPostman" },
+      { name: "REST APIs", icon: "TbApi" },
     ],
   },
   {
@@ -117,13 +117,10 @@ export const skillCategories = [
       { name: "Python", icon: "SiPython" },
       { name: "NumPy", icon: "SiNumpy" },
       { name: "Pandas", icon: "SiPandas" },
-      { name: "Matplotlib", icon: "SiPlotly" }, // or another available chart icon
+      { name: "Matplotlib", icon: "FaChartPie" }, // or another available chart icon
       { name: "SQL", icon: "SiMysql" },
-      { name: "Microsoft Excel", icon: "SiMicrosoftexcel" },
-      { name: "Power BI", icon: "SiPowerbi" },
-      { name: "Data Visualization", icon: "SiTableau" },
-      { name: "Data Cleaning", icon: "SiDatabricks" },
-      { name: "Jupyter Notebook", icon: "SiJupyter" },
+      { name: "Microsoft Excel", icon: "FaRegFileExcel" },
+      { name: "Power BI", icon: "BsBarChartFill" },
     ],
   },
   {
