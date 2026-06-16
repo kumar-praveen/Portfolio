@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { Computer, X, Mail, Download, ChevronDown, Plus } from "lucide-react";
-import { Button } from "./ui/Button";
+import { Button } from "./ui/button";
 import { personalInfo } from "@/data/portfolio";
 import {
   SiReact,

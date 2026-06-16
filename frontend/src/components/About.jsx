@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { MapPin, Mail, Calendar, Briefcase, Download } from "lucide-react";
-import { Button } from "./ui/Button";
+import { Button } from "./ui/button";
 import SectionHeading from "./SectionHeading";
 import { personalInfo } from "@/data/portfolio";
 
