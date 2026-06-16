@@ -20,6 +20,7 @@ app.use("/api/contact", contactRoutes);
 app.get("/", (req, res) => {
   res.json({ message: "Portfolio API is running" });
 });
+app.get("/health", (req, res) => res.status(200).send("ok"));
 
 app.listen(PORT, () => {
   connectDB();
