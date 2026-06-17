@@ -16,9 +16,9 @@ const ScrollProgress = () => {
   }, []);
 
   return (
-    <div className="fixed top-0 left-0 w-full h-[3px] z-[60] bg-transparent">
+    <div className="fixed top-0 left-0 w-full h-0.75 z-60 bg-transparent">
       <div
-        className="h-full bg-gradient-to-r from-blue-500 via-violet-500 to-fuchsia-500 transition-all duration-150 ease-out"
+        className="h-full bg-linear-to-r from-blue-500 via-violet-500 to-fuchsia-500 transition-all duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { ExternalLink, Computer } from "lucide-react";
+import { Eye } from "lucide-react";
 import { Button } from "./ui/button";
 import { Badge } from "./ui/badge";
 import SectionHeading from "./SectionHeading";
@@ -47,6 +47,7 @@ const Projects = () => {
             </button>
           ))}
         </motion.div>
+
         {/* Projects Grid */}
         <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           <AnimatePresence mode="popLayout">
@@ -60,29 +61,50 @@ const Projects = () => {
                 transition={{ duration: 0.3 }}
               >
                 <div className="group h-full rounded-2xl border border-border bg-card overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:border-primary/20 transition-all duration-300">
-                  {/* Project Image / Gradient */}
-                  <div
-                    className={`relative h-48 overflow-hidden`}
-                  >
-                    <img src={project.preview} alt={project.title} loading="lazy" className="w-full h-full object-cover" />
-                    {/* Overlay on hover */}
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors duration-300 flex items-center justify-center gap-3 opacity-0 group-hover:opacity-100">
-                      <a
-                        href={project.liveUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-3 rounded-full bg-white/90 text-gray-900 hover:bg-white hover:scale-110 transition-all"
-                      >
-                        <ExternalLink className="h-5 w-5" />
-                      </a>
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="p-3 rounded-full bg-white/90 text-gray-900 hover:bg-white hover:scale-110 transition-all"
-                      >
-                        <Computer className="h-5 w-5" />
-                      </a>
+                  {/* Project Image */}
+                  <div className="relative h-48 overflow-hidden">
+                    <img
+                      src={project.preview}
+                      alt={project.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover"
+                    />
+
+                    {/* Overlay:
+                        - Always visible on phones (default)
+                        - Only visible on hover on md+ screens
+                    */}
+                    <div
+                      className="
+                        absolute inset-0 flex items-center justify-center gap-3
+                        bg-black/25 opacity-100
+                        transition-all duration-300
+                        md:bg-black/0 md:opacity-0 md:group-hover:bg-black/30 md:group-hover:opacity-100
+                      "
+                    >
+                      {project.liveUrl && (
+                        <a
+                          href={project.liveUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`View ${project.title} live`}
+                          className="p-3 rounded-full bg-white/90 text-gray-900 hover:bg-white hover:scale-110 transition-all"
+                        >
+                          <Eye className="h-5 w-5" />
+                        </a>
+                      )}
+
+                      {project.githubUrl && (
+                        <a
+                          href={project.githubUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          aria-label={`View ${project.title} source code on GitHub`}
+                          className="p-3 rounded-full bg-white/90 text-gray-900 hover:bg-white hover:scale-110 transition-all"
+                        >
+                          <SiGithub className="h-5 w-5" />
+                        </a>
+                      )}
                     </div>
                   </div>
 
@@ -115,9 +137,14 @@ const Projects = () => {
           viewport={{ once: true }}
           className="text-center mt-12"
         >
-          <Button variant="outline" size="lg">
-            <SiGithub className="mr-2 h-4 w-4" />
-            <a href={personalInfo.social.github} target="_blank">
+          <Button variant="outline" size="lg" asChild>
+            <a
+              href={personalInfo.social.github}
+              target="_blank"
+              rel="noreferrer"
+              className="flex items-center"
+            >
+              <SiGithub className="mr-2 h-4 w-4" />
               View More on GitHub
             </a>
           </Button>

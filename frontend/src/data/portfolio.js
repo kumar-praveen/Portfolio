@@ -25,10 +25,10 @@ export const personalInfo = {
     instagram: "https://instagram.com/praveen.ydv45",
   },
   stats: [
-    { label: "Fresher", value: "5+" },
-    { label: "Projects Completed", value: "20+" },
-    { label: "Happy Clients", value: "30+" },
-    { label: "Open Source Contributions", value: "100+" },
+    { label: "Years of Technical Journey", value: "3+" },
+    { label: "Minor Projects Completed", value: "30+" },
+    { label: "Major Projects Completed", value: "20+" },
+    { label: "Technologies Explored", value: "25+" },
   ],
 };
 
@@ -85,9 +85,9 @@ export const projects = [
   },
   {
     id: 4,
-    title: "Mahabodhi Collge Clone",
+    title: "Mahabodhi College Clone",
     description:
-      "A feature-rich chat application with real-time messaging, file sharing, voice/video calls, and end-to-end encryption.",
+      "A production grade frontend clone of aleardy existing website of Mahabodhi College. Build during an intership.",
     category: "Frontend",
     technologies: ["NextJS", "Express.js", "MongoDB"],
     liveUrl: "#",

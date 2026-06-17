@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://praveen-portfolio45.vercel.app/sitemap.xml
+Host: praveen-portfolio45.vercel.app

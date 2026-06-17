@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { navLinks } from "@/data/portfolio";
@@ -10,13 +10,18 @@ const Navbar = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeSection, setActiveSection] = useState("home");
 
+  const scrollTimeoutRef = useRef(null);
+
+  const getIdFromHref = (href) => (href ? href.replace(/^#/, "") : "");
+
   useEffect(() => {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
 
       const sections = navLinks.map((link) =>
-        document.getElementById(link.href),
+        document.getElementById(getIdFromHref(link.href)),
       );
+
       const scrollPosition = window.scrollY + 200;
 
       for (let i = sections.length - 1; i >= 0; i--) {
@@ -28,15 +33,35 @@ const Navbar = () => {
     };
 
     window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      if (scrollTimeoutRef.current) {
+        clearTimeout(scrollTimeoutRef.current);
+      }
+    };
   }, []);
 
   const scrollToSection = (href) => {
-    const element = document.getElementById(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+    const id = getIdFromHref(href);
+    const element = document.getElementById(id);
+    if (!element) return;
+
+    // If mobile menu is open, close it first then scroll after the collapse animation.
+    if (mobileOpen) {
+      setMobileOpen(false);
+
+      // Match your mobile menu exit animation duration (0.3s)
+      if (scrollTimeoutRef.current) clearTimeout(scrollTimeoutRef.current);
+      scrollTimeoutRef.current = setTimeout(() => {
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 300);
+
+      return;
     }
-    setMobileOpen(false);
+
+    // Desktop / menu already closed
+    element.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
   return (
@@ -74,7 +99,7 @@ const Navbar = () => {
                 {activeSection === link.href && (
                   <motion.span
                     layoutId="activeNav"
-                    className="absolute bottom-0 left-1/2 -translate-x-1/2 w-6 h-[2px] bg-primary rounded-full"
+                    className="absolute bottom-0 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-primary rounded-full"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -98,7 +123,7 @@ const Navbar = () => {
               variant="ghost"
               size="icon"
               className="md:hidden"
-              onClick={() => setMobileOpen(!mobileOpen)}
+              onClick={() => setMobileOpen((o) => !o)}
             >
               {mobileOpen ? (
                 <X className="h-5 w-5" />

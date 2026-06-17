@@ -27,11 +27,11 @@ const About = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-80px" }}
             transition={{ duration: 0.6 }}
-            className="flex-shrink-0"
+            className="shrink-0"
           >
             <div className="relative">
               <div className="w-64 h-64 md:w-80 md:h-80 rounded-2xl overflow-hidden border-2 border-primary/20 shadow-xl">
-                <div className="w-full h-full bg-gradient-to-br from-primary/20 via-orange-500/20 to-orange-500/20 flex items-center justify-center">
+                <div className="w-full h-full bg-linear-to-br from-primary/20 via-orange-500/20 to-orange-500/20 flex items-center justify-center">
                   <span className="text-8xl">👨‍💻</span>
                 </div>
               </div>

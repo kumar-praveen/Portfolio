@@ -23,7 +23,7 @@ const Certifications = () => {
             >
               <div className="group h-full rounded-2xl border border-border bg-card overflow-hidden hover:shadow-xl hover:shadow-primary/5 hover:border-primary/20 transition-all duration-300">
                 {/* Top gradient bar */}
-                <div className={`h-2 bg-gradient-to-r ${cert.gradient}`} />
+                <div className={`h-2 bg-linear-to-r ${cert.gradient}`} />
 
                 <div className="p-6">
                   <div className="flex items-start justify-between mb-4">
